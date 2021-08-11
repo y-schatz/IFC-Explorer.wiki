@@ -7,7 +7,7 @@
 • your screen resolution must be 1200x700 (px) or higher.
 
 **Steps :**\
-• download the .zip archive.\
+• download the .zip archive : https://github.com/y-schatz/IFC-Explorer/releases .\
 • unzip it and copy the content on C:\ProgramFiles\HEPIA.\
 • right click on IfcExplorer.exe (C:\ProgramFiles\HEPIA\IfcExplorer\bin\Debug) and select create a shortcut.\
 • move the shortcut on your Desktop.\
