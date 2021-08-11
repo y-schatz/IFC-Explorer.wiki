@@ -1,1 +1,1 @@
-Appplies to : 1.0.0
+Appplies to release(s) : 1.0.0
