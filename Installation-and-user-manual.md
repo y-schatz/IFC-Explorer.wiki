@@ -1,4 +1,4 @@
-**Appplies to** : 1.0.0
+**Applies to** : 1.0.0
 
 ## **Installation steps**
 
