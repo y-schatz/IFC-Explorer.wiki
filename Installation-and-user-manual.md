@@ -11,7 +11,7 @@
 • unzip it and copy the content on C:\ProgramFiles\HEPIA.\
 • right click on IfcExplorer.exe (C:\ProgramFiles\HEPIA\IfcExplorer\bin\Debug) and select create a shortcut.\
 • move the shortcut on your Desktop.\
-• give it an icon (C:\ProgramFiles\HEPIA\IfcExplorer\img\favicon.ico).\
+• give it the **Ifc Explorer icon** (C:\ProgramFiles\HEPIA\IfcExplorer\img\favicon.ico). [You can follow this procedure](https://www.wikihow.com/Change-the-Icon-for-an-Exe-File) (from #11)\
 \
 Then, you can use it !
 
